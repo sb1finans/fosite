@@ -21,7 +21,7 @@ require (
 	github.com/ecordell/optgen v0.0.6
 	github.com/golang/mock v1.6.0
 	github.com/gorilla/mux v1.8.0
-	github.com/gorilla/websocket v1.4.2
+	github.com/gorilla/websocket v1.5.3
 	github.com/hashicorp/go-retryablehttp v0.6.8
 	github.com/magiconair/properties v1.8.1
 	github.com/mattn/goveralls v0.0.6
